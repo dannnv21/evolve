@@ -1,0 +1,12 @@
+#!/bin/sh
+# Añade "Co-authored-by" de los compañeros presentes (fichero .git/coautores.txt que crea turno.ps1).
+# Funciona también con "git commit -m" y con los commits que hace Claude Code.
+case "$2" in merge|squash) exit 0 ;; esac
+f="$(git rev-parse --git-dir)/coautores.txt"
+[ -f "$f" ] || exit 0
+while IFS= read -r linea || [ -n "$linea" ]; do
+  linea=$(printf '%s' "$linea" | tr -d '\r')
+  [ -n "$linea" ] && git interpret-trailers --in-place --if-exists addIfDifferent \
+      --trailer "Co-authored-by: $linea" "$1"
+done < "$f"
+exit 0

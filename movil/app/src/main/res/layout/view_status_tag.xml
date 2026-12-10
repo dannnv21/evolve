@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- StatusTag de Figma. El color lo pone EstadoPedidoUi según el estado; el texto también lo dice. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/estado"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@color/color_status_working"
+    android:paddingStart="@dimen/tag_padding_x"
+    android:paddingTop="@dimen/tag_padding_y"
+    android:paddingEnd="@dimen/tag_padding_x"
+    android:paddingBottom="@dimen/tag_padding_y"
+    android:textAppearance="@style/TextAppearance.Evolve.Label.Nav"
+    android:textColor="@color/color_text_on_action"
+    tools:text="@string/estado_en_proceso" />

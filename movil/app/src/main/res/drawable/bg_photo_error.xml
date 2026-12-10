@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Foto que no se ha subido: fondo y borde de peligro (el motivo va con icono y texto). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/color_bg_danger" />
+    <stroke android:width="@dimen/border_width" android:color="@color/color_text_danger" />
+</shape>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- lucide «circle-alert» (ISC). Acompaña a cada mensaje de error (RNF-05). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="14dp"
+    android:height="14dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M12,2a10,10 0,1 0,0 20a10,10 0,1 0,0 -20zM12,8v4M12,16h0.01"
+        android:strokeWidth="2"
+        android:strokeColor="#F87171"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

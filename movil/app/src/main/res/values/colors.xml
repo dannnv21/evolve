@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tokens de color de Figma (colección Theme, modo Dark por defecto). Nombre = variable de Figma. -->
+<resources>
+    <color name="color_bg_default">#09090B</color>
+    <color name="color_bg_surface">#151517</color>
+    <color name="color_bg_nav">#0C0C0E</color>
+    <color name="color_bg_track">#3F3F46</color>
+    <color name="color_border_default">#2C2C30</color>
+    <color name="color_border_strong">#36363A</color>
+    <!-- Brillo rojo del fondo de login y registro (degradado radial arriba a la derecha) -->
+    <color name="color_bg_glow">#381512</color>
+    <color name="color_bg_glow_transparent">#00381512</color>
+
+    <color name="color_action_primary">#EF4444</color>
+
+    <color name="color_text_default">#F4F4F5</color>
+    <color name="color_text_secondary">#C8C8CB</color>
+    <color name="color_text_muted">#8B8B91</color>
+    <color name="color_text_subtle">#77777C</color>
+    <color name="color_text_nav_inactive">#696970</color>
+    <color name="color_text_accent">#EF4444</color>
+    <color name="color_text_danger">#F87171</color>
+    <color name="color_text_on_action">#FFFFFF</color>
+    <color name="color_text_done">#B1B1B5</color>
+
+    <color name="color_bg_card">#141416</color>
+    <color name="color_bg_surface_raised">#18181B</color>
+    <color name="color_bg_danger">#1E1111</color>
+    <color name="color_border_dashed">#49494E</color>
+    <color name="color_bg_success">#14241A</color>
+    <color name="color_text_success">#4ADE80</color>
+    <!-- Velo para leer el ángulo sobre la foto -->
+    <color name="color_photo_scrim">#B309090B</color>
+    <!-- Borde del cuadro del icono del botón rojo de Inicio (blanco al 30 %) -->
+    <color name="color_border_on_action">#4DFFFFFF</color>
+
+    <!-- Tonos del StatusTag (plan, sección 5). Danger no está en Figma: usa los colores del botón Danger. -->
+    <color name="color_status_editing">#7C3AED</color>
+    <color name="color_status_quote">#B45309</color>
+    <color name="color_status_dropoff">#1D4ED8</color>
+    <color name="color_status_working">#EF4444</color>
+    <color name="color_status_ready">#15803D</color>
+    <color name="color_status_done">#303034</color>
+</resources>

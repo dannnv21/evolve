@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta (.card): fondo card y borde de 1 dp. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/color_bg_card" />
+    <stroke android:width="@dimen/border_width" android:color="@color/color_border_default" />
+</shape>

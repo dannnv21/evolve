@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Estilos de texto de Figma: Display/* (Barlow Condensed, siempre en mayúsculas), Body/* y Label/* (Inter).
+     El letterSpacing de Figma en % se pasa a em (19 % = 0.19). -->
+<resources>
+    <style name="TextAppearance.Evolve.Display.Logo" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/barlow_condensed_extrabold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:letterSpacing">0.18</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/color_text_default</item>
+    </style>
+
+    <style name="TextAppearance.Evolve.Display.H1Home" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/barlow_condensed_extrabold</item>
+        <item name="android:textSize">34sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/color_text_default</item>
+    </style>
+
+    <!-- Display/H1: titulares de login y registro -->
+    <style name="TextAppearance.Evolve.Display.H1" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/barlow_condensed_extrabold</item>
+        <item name="android:textSize">44sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+        <item name="android:lineSpacingMultiplier">0.92</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/color_text_default</item>
+    </style>
+
+    <style name="TextAppearance.Evolve.Display.H2Card" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/barlow_condensed_extrabold</item>
+        <item name="android:textSize">23sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/color_text_default</item>
+    </style>
+
+    <style name="TextAppearance.Evolve.Display.Quick" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/barlow_condensed_bold</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:includeFontPadding">false</item>
+        <item name="android:textColor">@color/color_text_default</item>
+    </style>
+
+    <style name="TextAppearance.Evolve.Body.Regular" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+        <item name="android:textColor">@color/color_text_muted</item>
+    </style>
+
+    <style name="TextAppearance.Evolve.Body.Strong" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/color_text_on_action</item>
+    </style>
+
+    <!-- Body/Input: lo que escribe el usuario en un campo -->
+    <style name="TextAppearance.Evolve.Body.Input" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/color_text_default</item>
+        <item name="android:textColorHint">@color/color_text_subtle</item>
+    </style>
+
+    <!-- Label/Field: etiqueta dentro del campo -->
+    <style name="TextAppearance.Evolve.Label.Field" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">9sp</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/color_text_subtle</item>
+    </style>
+
+    <!-- Label/Button: texto de los botones -->
+    <style name="TextAppearance.Evolve.Label.Button" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.Evolve.Label.Eyebrow" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/inter_bold</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.19</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/color_text_accent</item>
+    </style>
+
+    <!-- Display/Header title: título centrado de la cabecera -->
+    <style name="TextAppearance.Evolve.Display.HeaderTitle" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/barlow_condensed_bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textColor">@color/color_text_default</item>
+    </style>
+
+    <!-- Texto de las pestañas de la barra inferior y del StatusTag (Label/Small en mayúsculas) -->
+    <style name="TextAppearance.Evolve.Label.Nav" parent="TextAppearance.Evolve.Label.Small">
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TextAppearance.Evolve.Label.Small" parent="TextAppearance.AppCompat">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">9sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textColor">@color/color_text_subtle</item>
+    </style>
+</resources>

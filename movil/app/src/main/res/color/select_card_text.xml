@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Texto de una tarjeta de selección: blanco si está elegida, gris si no. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/color_text_default" android:state_selected="true" />
+    <item android:color="@color/color_text_muted" />
+</selector>

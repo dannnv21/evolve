@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Las 4 secciones de la barra inferior (RF-05). -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_inicio"
+        android:icon="@drawable/ic_house"
+        android:title="@string/nav_inicio" />
+    <item
+        android:id="@+id/nav_reservas"
+        android:icon="@drawable/ic_calendar_days"
+        android:title="@string/nav_reservas" />
+    <item
+        android:id="@+id/nav_perfil"
+        android:icon="@drawable/ic_circle_user_round"
+        android:title="@string/nav_perfil" />
+    <item
+        android:id="@+id/nav_evolve"
+        android:icon="@drawable/ic_wrench"
+        android:title="@string/nav_evolve" />
+</menu>

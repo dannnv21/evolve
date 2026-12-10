@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fondo de login y registro: negro con un brillo rojo arriba a la derecha (Figma). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/color_bg_default" />
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.8"
+                android:centerY="0.1"
+                android:gradientRadius="420dp"
+                android:startColor="@color/color_bg_glow"
+                android:endColor="@color/color_bg_glow_transparent" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,8 @@
+# Copia este fichero como local.properties (no se sube al repositorio).
+# Android Studio rellena sdk.dir solo al abrir el proyecto.
+sdk.dir=C\:\\Users\\TU_USUARIO\\AppData\\Local\\Android\\Sdk
+
+# URL de la API (termina en /):
+#  - emulador:        http://10.0.2.2:8000/api/v1/
+#  - móvil físico:    http://IP_DEL_PORTATIL:8000/api/v1/  (mismo Wi-Fi)
+evolve.serverUrl=http://10.0.2.2:8000/api/v1/

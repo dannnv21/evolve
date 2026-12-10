@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Velo de la tarjeta del último pedido: negro a la izquierda para leer el texto sobre la foto. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="0"
+        android:centerColor="#A6000000"
+        android:endColor="#00000000"
+        android:startColor="#F2000000" />
+</shape>

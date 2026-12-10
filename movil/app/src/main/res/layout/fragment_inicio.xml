@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Inicio (Figma Home/Mobile, RF-05): saludo, último pedido, nuevo pedido y accesos rápidos. -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/space_16"
+        android:paddingEnd="@dimen/space_16"
+        android:paddingBottom="@dimen/page_bottom_gap">
+
+        <!-- Greeting -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="bottom"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/inicio_eyebrow"
+                    android:textAppearance="@style/TextAppearance.Evolve.Label.Eyebrow" />
+
+                <TextView
+                    android:id="@+id/saludo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    android:accessibilityHeading="true"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:textAppearance="@style/TextAppearance.Evolve.Display.H1Home"
+                    tools:ignore="UnusedAttribute"
+                    tools:text="Hola, Alex." />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/numero_reservas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_8"
+                android:textAppearance="@style/TextAppearance.Evolve.Body.Regular"
+                android:textColor="@color/color_text_subtle"
+                tools:text="5 reservas" />
+        </LinearLayout>
+
+        <!-- Cargando la primera vez -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/cargando"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/color_action_primary"
+            app:trackColor="@color/color_bg_track"
+            app:trackCornerRadius="0dp"
+            app:trackThickness="@dimen/progress_height" />
+
+        <!-- Error al cargar: mensaje y reintentar -->
+        <LinearLayout
+            android:id="@+id/bloque_error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <include
+                android:id="@+id/aviso_error"
+                layout="@layout/view_aviso_error" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/boton_reintentar"
+                style="@style/Widget.Evolve.Button.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="@string/reintentar" />
+        </LinearLayout>
+
+        <!-- Card/LastOrder: foto del coche, velo oscuro y datos del pedido. Abre el detalle. -->
+        <FrameLayout
+            android:id="@+id/tarjeta_pedido"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/card_last_order_height"
+            android:layout_marginTop="@dimen/space_12"
+            android:background="@drawable/bg_card"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            android:padding="@dimen/border_width"
+            android:visibility="gone"
+            tools:visibility="visible">
+
+            <ImageView
+                android:id="@+id/foto_pedido"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_card_last_order_overlay" />
+
+            <LinearLayout
+                android:layout_width="266dp"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:padding="@dimen/space_16">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <include
+                        android:id="@+id/estado_pedido"
+                        layout="@layout/view_status_tag" />
+
+                    <TextView
+                        android:id="@+id/codigo_pedido"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/space_8"
+                        android:textAppearance="@style/TextAppearance.Evolve.Label.Nav"
+                        android:textColor="@color/color_text_muted"
+                        tools:text="#EV-0248" />
+                </LinearLayout>
+
+                <Space
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/inicio_ultimo_pedido"
+                    android:textAppearance="@style/TextAppearance.Evolve.Label.Nav"
+                    android:textColor="@color/color_text_muted" />
+
+                <TextView
+                    android:id="@+id/vehiculo_pedido"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:textAppearance="@style/TextAppearance.Evolve.Display.H2Card"
+                    tools:text="BMW M4 Competition" />
+
+                <TextView
+                    android:id="@+id/cambios_pedido"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textAppearance="@style/TextAppearance.Evolve.Body.Regular"
+                    tools:text="Wrap completo · Rojo cereza" />
+
+                <com.google.android.material.progressindicator.LinearProgressIndicator
+                    android:id="@+id/progreso_pedido"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:importantForAccessibility="no"
+                    android:max="100"
+                    app:indicatorColor="@color/color_action_primary"
+                    app:trackColor="@color/color_bg_track"
+                    app:trackCornerRadius="0dp"
+                    app:trackThickness="@dimen/progress_height"
+                    tools:progress="62" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_4"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/inicio_progreso"
+                        android:textAppearance="@style/TextAppearance.Evolve.Label.Nav"
+                        android:textColor="@color/color_text_muted" />
+
+                    <TextView
+                        android:id="@+id/porcentaje_pedido"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Evolve.Label.Nav"
+                        android:textColor="@color/color_text_default"
+                        tools:text="62 %" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center_vertical|end"
+                android:layout_marginEnd="@dimen/space_16"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/color_text_default" />
+        </FrameLayout>
+
+        <!-- Sin pedidos todavía -->
+        <LinearLayout
+            android:id="@+id/tarjeta_sin_pedidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/inicio_sin_pedidos_titulo"
+                android:textAppearance="@style/TextAppearance.Evolve.Display.H2Card" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_8"
+                android:text="@string/inicio_sin_pedidos_texto"
+                android:textAppearance="@style/TextAppearance.Evolve.Body.Regular" />
+        </LinearLayout>
+
+        <!-- Button/NewOrder -->
+        <LinearLayout
+            android:id="@+id/boton_nuevo_pedido"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:background="@drawable/bg_new_order"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="@dimen/button_min_height"
+            android:orientation="horizontal"
+            android:paddingStart="@dimen/space_12"
+            android:paddingTop="@dimen/space_12"
+            android:paddingEnd="@dimen/space_16"
+            android:paddingBottom="@dimen/space_12">
+
+            <ImageView
+                android:layout_width="@dimen/icon_button_size"
+                android:layout_height="@dimen/icon_button_size"
+                android:background="@drawable/bg_icon_box"
+                android:importantForAccessibility="no"
+                android:padding="9dp"
+                android:src="@drawable/ic_plus"
+                app:tint="@color/color_text_on_action" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_12"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/inicio_nuevo_pedido"
+                    android:textAppearance="@style/TextAppearance.Evolve.Display.Quick"
+                    android:textColor="@color/color_text_on_action" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:alpha="0.85"
+                    android:text="@string/inicio_nuevo_pedido_sub"
+                    android:textAppearance="@style/TextAppearance.Evolve.Label.Small"
+                    android:textColor="@color/color_text_on_action" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/color_text_on_action" />
+        </LinearLayout>
+
+        <!-- QuickActions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:id="@+id/rapido_reservas"
+                style="@style/Widget.Evolve.QuickCard"
+                android:layout_marginEnd="@dimen/space_4">
+
+                <ImageView
+                    style="@style/Widget.Evolve.QuickCard.Icon"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_calendar_days" />
+
+                <TextView
+                    style="@style/Widget.Evolve.QuickCard.Title"
+                    android:text="@string/inicio_rapido_reservas" />
+
+                <TextView
+                    style="@style/Widget.Evolve.QuickCard.Subtitle"
+                    android:text="@string/inicio_rapido_reservas_sub" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/rapido_ia"
+                style="@style/Widget.Evolve.QuickCard"
+                android:layout_marginStart="@dimen/space_4">
+
+                <ImageView
+                    style="@style/Widget.Evolve.QuickCard.Icon"
+                    android:importantForAccessibility="no"
+                    android:src="@drawable/ic_wand_sparkles" />
+
+                <TextView
+                    style="@style/Widget.Evolve.QuickCard.Title"
+                    android:text="@string/inicio_rapido_ia" />
+
+                <TextView
+                    style="@style/Widget.Evolve.QuickCard.Subtitle"
+                    android:text="@string/inicio_rapido_ia_sub" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

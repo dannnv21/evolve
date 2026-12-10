@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Español: idioma principal y de respaldo (spec 002). Todo texto nuevo se añade aquí primero
+     y después en values-en y values-ca con la misma clave. -->
+<resources>
+    <string name="app_name" translatable="false">Evolve</string>
+    <string name="marca" translatable="false">EVOLVE</string>
+    <string name="marca_inicial" translatable="false">E</string>
+    <!-- Código del pedido tal cual lo da la API: #EV-0248 -->
+    <string name="codigo_pedido" translatable="false">#%1$s</string>
+    <string name="lema" translatable="false">Rebuild your ride</string>
+    <string name="reintentar">Reintentar</string>
+
+    <!-- Acceso: login, registro y recuperar contraseña (T6) -->
+    <string name="campo_email">Email</string>
+    <string name="campo_email_ejemplo">tu@email.com</string>
+    <string name="campo_contrasena">Contraseña</string>
+    <string name="campo_repetir_contrasena">Repetir contraseña</string>
+    <string name="campo_nombre">Nombre</string>
+    <string name="campo_apellidos">Apellidos</string>
+
+    <string name="login_titulo">Bienvenido de nuevo</string>
+    <string name="login_subtitulo">Accede a tus proyectos y reservas.</string>
+    <string name="login_boton">Iniciar sesión</string>
+    <string name="login_olvidada">He olvidado mi contraseña</string>
+    <string name="login_sin_cuenta">¿Aún no tienes cuenta?</string>
+    <string name="login_ir_registro">Regístrate</string>
+
+    <string name="registro_titulo">Crea tu cuenta</string>
+    <string name="registro_subtitulo">Empieza a diseñar el coche que imaginas.</string>
+    <string name="registro_boton">Crear cuenta</string>
+    <string name="registro_con_cuenta">¿Ya tienes cuenta?</string>
+    <string name="registro_ir_login">Inicia sesión</string>
+    <string name="registro_hecho_inicia">Cuenta creada. Inicia sesión para continuar.</string>
+
+    <string name="recuperar_titulo">Recupera tu contraseña</string>
+    <string name="recuperar_subtitulo">Escribe tu email y te enviaremos un enlace para crear una contraseña nueva.</string>
+    <string name="recuperar_boton">Enviar enlace</string>
+    <string name="recuperar_enviado">Si el email existe, recibirás un enlace en unos minutos. Ábrelo desde este móvil para crear la contraseña nueva.</string>
+    <string name="recuperar_volver">Volver a iniciar sesión</string>
+
+    <string name="nueva_titulo">Nueva contraseña</string>
+    <string name="nueva_subtitulo">Elige la contraseña nueva de tu cuenta.</string>
+    <string name="nueva_boton">Guardar contraseña</string>
+    <string name="nueva_hecha">Contraseña actualizada. Ya puedes iniciar sesión.</string>
+    <string name="nueva_enlace_caducado">El enlace ha caducado o ya se ha usado. Pide otro.</string>
+    <string name="nueva_pedir_otro">Pedir otro enlace</string>
+
+    <string name="cerrar_sesion">Cerrar sesión</string>
+
+    <!-- Errores de formulario. Se muestran junto al campo con borde e icono (RNF-05). -->
+    <string name="error_obligatorio">Este campo es obligatorio</string>
+    <string name="error_email_no_valido">Escribe un email válido</string>
+    <string name="error_contrasena_debil">Mínimo 8 caracteres, una mayúscula y un número</string>
+    <string name="error_no_coinciden">Las contraseñas no coinciden</string>
+    <string name="error_revisa_campo">Revisa este campo</string>
+    <string name="error_email_existe">Ya existe una cuenta con ese email</string>
+    <string name="error_credenciales">Email o contraseña incorrectos</string>
+    <string name="error_cuenta_desactivada">Tu cuenta está desactivada. Contacta con el taller.</string>
+
+    <!-- Barra inferior y cabecera (T7, RF-05) -->
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_reservas">Reservas</string>
+    <string name="nav_perfil">Perfil</string>
+    <string name="nav_evolve" translatable="false">Evolve</string>
+    <string name="volver">Volver</string>
+    <string name="notificaciones_abrir">Notificaciones</string>
+    <plurals name="notificaciones_abrir_sin_leer">
+        <item quantity="one">Notificaciones, %1$d sin leer</item>
+        <item quantity="other">Notificaciones, %1$d sin leer</item>
+    </plurals>
+
+    <!-- Inicio (T7, RF-05) -->
+    <string name="inicio_eyebrow">Mi garaje</string>
+    <string name="inicio_saludo">Hola, %1$s.</string>
+    <plurals name="inicio_reservas">
+        <item quantity="one">%1$d reserva</item>
+        <item quantity="other">%1$d reservas</item>
+    </plurals>
+    <string name="inicio_ultimo_pedido">Último pedido</string>
+    <string name="inicio_abrir_pedido">Abrir el pedido %1$s</string>
+    <string name="inicio_progreso">Trabajo en taller</string>
+    <string name="inicio_porcentaje">%1$d %%</string>
+    <string name="inicio_sin_pedidos_titulo">Aún no tienes pedidos</string>
+    <string name="inicio_sin_pedidos_texto">Empieza uno con las fotos de tu coche y los cambios que quieres.</string>
+    <string name="inicio_nuevo_pedido">Iniciar nuevo pedido</string>
+    <string name="inicio_nuevo_pedido_sub">Fotos, cambios y presupuesto</string>
+    <string name="inicio_rapido_reservas">Mis reservas</string>
+    <string name="inicio_rapido_reservas_sub">Seguimiento y citas</string>
+    <string name="inicio_rapido_ia">Estudio IA</string>
+    <string name="inicio_rapido_ia_sub">Render y vista 360º</string>
+
+    <!-- Secciones que se completan en otras tareas (T11 y T13) -->
+    <string name="reservas_titulo">Mis reservas</string>
+    <string name="perfil_titulo">Mi perfil</string>
+    <string name="taller_titulo">El taller</string>
+
+    <!-- Notificaciones (T7, RF-18) -->
+    <string name="notificaciones_titulo">Notificaciones</string>
+    <string name="notificaciones_eyebrow">Centro de avisos</string>
+    <string name="notificaciones_h1">Novedades</string>
+    <string name="notificaciones_nuevo">Nuevo</string>
+    <string name="notificaciones_ver_pedido">Ver pedido</string>
+    <string name="notificaciones_marcar_todas">Marcar todas como leídas</string>
+    <string name="notificaciones_vacio">No tienes avisos todavía.</string>
+
+    <!-- Estado del pedido tal como lo ve el cliente (plan, sección 5). El código del estado no se traduce. -->
+    <string name="estado_borrador">Borrador</string>
+    <string name="estado_solicitado">Esperando presupuesto</string>
+    <string name="estado_presupuestado">Presupuesto disponible</string>
+    <string name="estado_pendiente">Pendiente</string>
+    <string name="estado_en_proceso">En proceso</string>
+    <string name="estado_esperando_piezas">En proceso · Esperando piezas</string>
+    <string name="estado_listo">Listo para recoger</string>
+    <string name="estado_entregado">Finalizado</string>
+    <string name="estado_rechazado">Rechazado</string>
+    <string name="estado_cancelado">Cancelado</string>
+    <string name="estado_desconocido">Estado sin definir</string>
+
+    <!-- Nuevo pedido, pasos 1 y 2 (T8, RF-06, RF-07) -->
+    <string name="nuevo_titulo">Diseñar pedido</string>
+    <string name="nuevo_paso">Paso %1$d de %2$d</string>
+    <string name="continuar">Continuar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="paso1_titulo">Tu vehículo</string>
+    <string name="paso1_subtitulo">Identifica el coche que vamos a transformar.</string>
+    <string name="paso1_mis_vehiculos">Tus vehículos</string>
+    <string name="paso1_anadir_otro">Añadir otro vehículo</string>
+    <string name="paso1_ayuda">Marca, modelo y matrícula son obligatorios. El año es opcional.</string>
+    <string name="campo_marca">Marca</string>
+    <string name="campo_marca_ejemplo">Ej.: BMW</string>
+    <string name="campo_modelo">Modelo</string>
+    <string name="campo_modelo_ejemplo">Ej.: M4 Competition</string>
+    <string name="campo_anio">Año</string>
+    <string name="campo_anio_ejemplo">Ej.: 2023</string>
+    <string name="campo_matricula">Matrícula</string>
+    <string name="campo_matricula_ejemplo">Ej.: 1234 ABC</string>
+    <string name="error_anio">Escribe un año entre 1950 y el actual</string>
+    <string name="error_matricula">Entre 4 y 15 caracteres</string>
+    <string name="error_matricula_existe">Ya hay un vehículo con esa matrícula</string>
+    <string name="paso2_titulo">Añade fotos</string>
+    <string name="paso2_subtitulo">Sube hasta 5 fotos con buena luz: frontal, laterales y trasera.</string>
+    <string name="paso2_anadir">Añadir fotos del vehículo</string>
+    <string name="paso2_formatos">JPG, PNG o WEBP · Máx. 10 MB</string>
+    <plurals name="paso2_quedan">
+        <item quantity="one">Puedes añadir %1$d foto más</item>
+        <item quantity="other">Puedes añadir %1$d fotos más</item>
+    </plurals>
+    <string name="paso2_completo">Ya tienes las 5 fotos. Quita una para cambiarla.</string>
+    <string name="paso2_angulo_titulo">¿Qué parte del coche se ve?</string>
+    <string name="paso2_quitar">Quitar la foto %1$s</string>
+    <string name="paso2_subiendo">Subiendo…</string>
+    <string name="error_foto_grande">Supera los 10 MB</string>
+    <string name="error_foto_formato">Solo JPG, PNG o WEBP</string>
+    <string name="angulo_frontal">Frontal</string>
+    <string name="angulo_trasera">Trasera</string>
+    <string name="angulo_lateral_izq">Lateral izquierdo</string>
+    <string name="angulo_lateral_der">Lateral derecho</string>
+    <string name="angulo_frontal_izq">Frontal izquierda</string>
+    <string name="angulo_frontal_der">Frontal derecha</string>
+    <string name="angulo_trasera_izq">Trasera izquierda</string>
+    <string name="angulo_trasera_der">Trasera derecha</string>
+
+    <!-- Nuevo pedido, pasos 3 y 4, confirmación y éxito (T9, RF-08 a RF-10) -->
+    <string name="paso3_titulo">¿Qué imaginas?</string>
+    <string name="paso3_subtitulo">Puedes elegir varios cambios y describir el resultado que buscas.</string>
+    <string name="paso3_detalle_ejemplo">Ej.: rojo cereza, negro mate…</string>
+    <string name="paso3_detalle">Detalle · %1$s</string>
+    <string name="paso3_referencia_anadir">Añadir foto de referencia</string>
+    <string name="paso3_referencia">Foto de referencia</string>
+    <string name="paso3_referencia_quitar">Quitar la foto de referencia de %1$s</string>
+    <string name="paso3_descripcion">Describe las modificaciones</string>
+    <string name="paso3_descripcion_ejemplo">Ej.: rojo cereza metalizado, llantas negras de 19 pulgadas…</string>
+    <string name="paso3_ia_titulo">Previsualizar con IA</string>
+    <string name="paso3_ia_sub">Genera un concepto y explóralo en 360°</string>
+    <string name="error_sin_modificaciones">Elige al menos una modificación para continuar</string>
+    <string name="paso4_titulo">Fecha y resumen</string>
+    <string name="paso4_subtitulo">Elige cuándo puedes traer el vehículo.</string>
+    <string name="paso4_fecha">Fecha preferida</string>
+    <string name="paso4_fecha_elegir">Elige un día</string>
+    <string name="paso4_hora">Hora de entrada</string>
+    <string name="paso4_sin_dias">No quedan días libres en los próximos 30 días. Inténtalo más adelante.</string>
+    <string name="paso4_hora_ocupada">%1$s, ocupada</string>
+    <string name="paso4_resumen">Resumen del pedido</string>
+    <string name="paso4_resumen_vehiculo">Vehículo</string>
+    <string name="paso4_resumen_fotos">Fotos</string>
+    <plurals name="paso4_fotos">
+        <item quantity="one">%1$d archivo</item>
+        <item quantity="other">%1$d archivos</item>
+    </plurals>
+    <string name="paso4_resumen_modificaciones">Modificaciones</string>
+    <plurals name="paso4_modificaciones">
+        <item quantity="one">%1$d seleccionada</item>
+        <item quantity="other">%1$d seleccionadas</item>
+    </plurals>
+    <string name="paso4_resumen_entrada">Entrada</string>
+    <string name="paso4_resumen_nota">Recibirás un presupuesto. Podrás aceptarlo o rechazarlo antes de confirmar la cita.</string>
+    <string name="paso4_solicitar">Solicitar presupuesto</string>
+    <string name="error_sin_franja">Elige el día y la hora de entrada</string>
+    <string name="fecha_y_hora">%1$s · %2$s</string>
+    <string name="confirmar_eyebrow">Confirmar solicitud</string>
+    <string name="confirmar_titulo">¿Enviamos tu idea al taller?</string>
+    <string name="confirmar_texto">El equipo de Evolve revisará las fotos y te enviará un presupuesto en menos de 24 horas. No se realiza ningún cargo.</string>
+    <string name="confirmar_revisar">Revisar</string>
+    <string name="confirmar_enviar">Enviar solicitud</string>
+    <string name="exito_titulo">Nuevo pedido</string>
+    <string name="exito_eyebrow">Solicitud enviada</string>
+    <string name="exito_h1">Tu idea ya está en marcha</string>
+    <string name="exito_texto">El taller revisará la propuesta y recibirás el presupuesto antes de 24 horas.</string>
+    <string name="exito_ver_reservas">Ver mis reservas</string>
+
+    <!-- Errores generales -->
+    <string name="error_red">No hay conexión. Inténtalo de nuevo.</string>
+    <string name="error_servidor">Algo ha fallado en el servidor. Inténtalo más tarde.</string>
+    <string name="error_sesion_caducada">Tu sesión ha caducado. Vuelve a iniciar sesión.</string>
+    <string name="error_franja_ocupada">Esa hora ya está ocupada. Elige otra.</string>
+
+    <!-- T10–T13: reservas, detalle, presupuesto, pago, valoración, Estudio IA, perfil y taller -->
+    <string name="progreso">Progreso: %1$d %%</string>
+    <string name="reservas_eyebrow">Tus pedidos</string>
+    <string name="reservas_todas">Todas</string>
+    <string name="reservas_en_curso">En curso</string>
+    <string name="reservas_finalizadas">Finalizadas</string>
+    <string name="reservas_vacio">No hay pedidos con este filtro.</string>
+    <string name="detalle_eyebrow">Detalle del pedido</string>
+    <string name="detalle_resumen">Resumen</string>
+    <string name="detalle_entrega">Entrega estimada</string>
+    <string name="detalle_historial">Historial</string>
+    <string name="detalle_motivo_rechazo">Motivo del rechazo: %1$s</string>
+    <string name="detalle_reabrir">Reabrir y editar</string>
+    <string name="detalle_reabierto">Pedido reabierto</string>
+    <string name="detalle_cancelar">Cancelar pedido</string>
+    <string name="detalle_cancelar_titulo">¿Cancelar el pedido?</string>
+    <string name="detalle_cancelar_texto">Se liberará la cita reservada. No se puede deshacer.</string>
+    <string name="detalle_cancelado">Pedido cancelado</string>
+    <string name="presupuesto_titulo">Presupuesto</string>
+    <string name="presupuesto_base">Base imponible</string>
+    <string name="presupuesto_iva">IVA</string>
+    <string name="presupuesto_total">Total</string>
+    <string name="presupuesto_valido">Válido hasta</string>
+    <string name="presupuesto_estado">Estado</string>
+    <string name="presupuesto_estado_enviado">Pendiente de respuesta</string>
+    <string name="presupuesto_estado_aceptado">Aceptado</string>
+    <string name="presupuesto_estado_rechazado">Rechazado</string>
+    <string name="presupuesto_aceptar">Aceptar presupuesto</string>
+    <string name="presupuesto_rechazar">Rechazar presupuesto</string>
+    <string name="presupuesto_motivo">Motivo (opcional)</string>
+    <string name="presupuesto_aceptado">Presupuesto aceptado</string>
+    <string name="presupuesto_rechazado">Presupuesto rechazado</string>
+    <string name="pago_titulo">Pago</string>
+    <string name="pago_pagado">Pagado</string>
+    <string name="pago_pendiente">Pendiente</string>
+    <string name="pago_completo">Pedido pagado por completo</string>
+    <string name="pago_importe">Importe a pagar (€)</string>
+    <string name="pago_simulado">Pago simulado: no se pide ni se guarda ninguna tarjeta. Puedes pagar en varias veces.</string>
+    <string name="pago_pagar">Pagar</string>
+    <string name="pago_importe_invalido">El importe debe ser mayor que 0 y no superar lo pendiente</string>
+    <string name="pago_hecho">Pago registrado</string>
+    <string name="valorar_titulo">Valora el trabajo</string>
+    <string name="valorar_comentario">Comentario (opcional)</string>
+    <string name="valorar_enviar">Enviar valoración</string>
+    <string name="valorar_sin_estrellas">Elige de 1 a 5 estrellas</string>
+    <string name="valorar_gracias">¡Gracias por tu valoración!</string>
+    <string name="valorar_hecho">Ya has valorado este pedido</string>
+    <string name="estudio_titulo">Estudio IA</string>
+    <string name="estudio_eyebrow">Estudio IA</string>
+    <string name="estudio_h1">Visualiza tu idea</string>
+    <string name="estudio_vacio">Aún no hay diseños. Describe el cambio y genera el primero.</string>
+    <string name="estudio_version">Versión %1$d</string>
+    <string name="estudio_generando">Generando el diseño…</string>
+    <string name="estudio_progreso">Generando · %1$d %%</string>
+    <string name="estudio_error">No se pudo generar el diseño. Prueba otra vez.</string>
+    <string name="estudio_visor">Vista 360º del diseño</string>
+    <string name="estudio_girar">Girar el coche</string>
+    <string name="estudio_ayuda_visor">Arrastra sobre la imagen o usa la barra para girar el coche.</string>
+    <string name="estudio_restaurar">Volver a esta versión</string>
+    <string name="estudio_restaurada">Versión recuperada</string>
+    <string name="estudio_usar">Usar en el pedido</string>
+    <string name="estudio_usada">Versión elegida: se enviará con la solicitud</string>
+    <string name="estudio_pedir">Pide un diseño</string>
+    <string name="estudio_cambiar">Pide un cambio sobre esta versión</string>
+    <string name="estudio_peticion">¿Qué quieres ver?</string>
+    <string name="estudio_peticion_corta">Escribe al menos 3 caracteres</string>
+    <string name="estudio_generar">Generar diseño</string>
+    <string name="estudio_sin_fotos">Sube al menos una foto del coche antes de generar</string>
+    <string name="perfil_eyebrow">Tu cuenta</string>
+    <string name="perfil_avatar">Foto de perfil</string>
+    <string name="perfil_cambiar_avatar">Cambiar foto de perfil</string>
+    <string name="perfil_avatar_invalido">La foto debe ser JPG, PNG o WebP de hasta 10 MB</string>
+    <string name="perfil_avatar_guardado">Foto de perfil actualizada</string>
+    <string name="perfil_datos">Datos personales</string>
+    <string name="perfil_telefono">Teléfono</string>
+    <string name="perfil_dni">DNI</string>
+    <string name="perfil_guardar">Guardar cambios</string>
+    <string name="perfil_guardado">Datos guardados</string>
+    <string name="perfil_contrasena">Cambiar contraseña</string>
+    <string name="perfil_contrasena_actual">Contraseña actual</string>
+    <string name="perfil_contrasena_nueva">Nueva contraseña</string>
+    <string name="perfil_contrasena_repetir">Repetir nueva contraseña</string>
+    <string name="perfil_cambiar_contrasena">Cambiar contraseña</string>
+    <string name="perfil_contrasena_incorrecta">La contraseña actual no es correcta</string>
+    <string name="perfil_contrasena_cambiada">Contraseña cambiada</string>
+    <string name="taller_eyebrow">Evolve</string>
+    <string name="taller_texto">Taller de modificaciones estéticas. Ven a vernos o escríbenos.</string>
+    <string name="taller_direccion">Dirección</string>
+    <string name="taller_horario">Horario</string>
+    <string name="taller_como_llegar">Cómo llegar</string>
+    <string name="taller_llamar">Llamar</string>
+    <string name="taller_escribir">Escribir un email</string>
+</resources>

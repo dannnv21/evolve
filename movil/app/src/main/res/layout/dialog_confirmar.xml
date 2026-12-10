@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Overlay/ConfirmRequest (RF-10): resumen corto y Revisar / Enviar solicitud. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card"
+    android:orientation="vertical"
+    android:padding="@dimen/space_20">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/confirmar_eyebrow"
+        android:textAppearance="@style/TextAppearance.Evolve.Label.Eyebrow" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:accessibilityHeading="true"
+        android:text="@string/confirmar_titulo"
+        android:textAppearance="@style/TextAppearance.Evolve.Display.H2Card"
+        tools:ignore="UnusedAttribute" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:text="@string/confirmar_texto"
+        android:textAppearance="@style/TextAppearance.Evolve.Body.Regular" />
+
+    <include
+        android:id="@+id/fila_vehiculo"
+        layout="@layout/view_fila_resumen" />
+
+    <include
+        android:id="@+id/fila_fecha"
+        layout="@layout/view_fila_resumen" />
+
+    <include
+        android:id="@+id/aviso_error"
+        layout="@layout/view_aviso_error" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_24"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/boton_revisar"
+            style="@style/Widget.Evolve.Button.Secondary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:maxLines="1"
+            android:text="@string/confirmar_revisar" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/boton_enviar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_12"
+            android:layout_weight="1.4"
+            android:maxLines="1"
+            android:text="@string/confirmar_enviar" />
+    </LinearLayout>
+</LinearLayout>

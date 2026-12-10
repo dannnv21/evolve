@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brand/Logo de Figma: cuadrado rojo con la «E» y el nombre EVOLVE. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical"
+    android:orientation="horizontal">
+
+    <TextView
+        android:layout_width="@dimen/brand_mark_size"
+        android:layout_height="@dimen/brand_mark_size"
+        android:background="@color/color_action_primary"
+        android:gravity="center"
+        android:importantForAccessibility="no"
+        android:text="@string/marca_inicial"
+        android:textAppearance="@style/TextAppearance.Evolve.Display.Logo"
+        android:textColor="@color/color_text_on_action"
+        android:letterSpacing="0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_8"
+        android:text="@string/marca"
+        android:textAppearance="@style/TextAppearance.Evolve.Display.Logo" />
+</LinearLayout>

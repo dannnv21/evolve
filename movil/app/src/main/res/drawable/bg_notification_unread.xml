@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aviso sin leer (Mobile/Card/Notification): degradado de 150° y borde de 1 dp. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient
+        android:angle="315"
+        android:endColor="#111113"
+        android:startColor="#171719" />
+    <stroke android:width="@dimen/border_width" android:color="@color/color_border_strong" />
+</shape>

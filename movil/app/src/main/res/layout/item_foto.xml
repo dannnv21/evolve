@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Una foto de la cuadrícula del paso 2: miniatura cuadrada, ángulo, X para quitarla, y si falla, el motivo. -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_card">
+
+    <ImageView
+        android:id="@+id/miniatura"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- Motivo por el que no se subió (icono + texto, nunca solo color) -->
+    <LinearLayout
+        android:id="@+id/bloque_error"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_photo_error"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="@dimen/space_8"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/miniatura"
+        app:layout_constraintEnd_toEndOf="@id/miniatura"
+        app:layout_constraintStart_toStartOf="@id/miniatura"
+        app:layout_constraintTop_toTopOf="@id/miniatura">
+
+        <ImageView
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_circle_alert"
+            app:tint="@color/color_text_danger" />
+
+        <TextView
+            android:id="@+id/texto_error"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:gravity="center"
+            android:textAppearance="@style/TextAppearance.Evolve.Label.Small"
+            android:textColor="@color/color_text_danger"
+            tools:text="Supera los 10 MB" />
+    </LinearLayout>
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/subiendo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:indeterminate="true"
+        android:visibility="gone"
+        app:indicatorColor="@color/color_action_primary"
+        app:indicatorSize="28dp"
+        app:layout_constraintBottom_toBottomOf="@id/miniatura"
+        app:layout_constraintEnd_toEndOf="@id/miniatura"
+        app:layout_constraintStart_toStartOf="@id/miniatura"
+        app:layout_constraintTop_toTopOf="@id/miniatura"
+        app:trackColor="@color/color_bg_track" />
+
+    <TextView
+        android:id="@+id/angulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:background="@color/color_photo_scrim"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:paddingStart="6dp"
+        android:paddingTop="@dimen/space_4"
+        android:paddingEnd="6dp"
+        android:paddingBottom="@dimen/space_4"
+        android:textAppearance="@style/TextAppearance.Evolve.Label.Nav"
+        android:textColor="@color/color_text_default"
+        app:layout_constraintBottom_toBottomOf="@id/miniatura"
+        app:layout_constraintEnd_toEndOf="@id/miniatura"
+        app:layout_constraintStart_toStartOf="@id/miniatura"
+        tools:text="Frontal" />
+
+    <ImageButton
+        android:id="@+id/boton_quitar"
+        android:layout_width="@dimen/button_min_height"
+        android:layout_height="@dimen/button_min_height"
+        android:background="@null"
+        android:padding="8dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/bg_photo_remove_icon"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:ignore="ContentDescription" />
+</androidx.constraintlayout.widget.ConstraintLayout>

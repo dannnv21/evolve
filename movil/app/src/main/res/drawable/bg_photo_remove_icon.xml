@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- X de quitar foto: círculo oscuro de 32 dp con la X dentro (zona táctil de 48 en el botón). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_photo_remove" />
+    <item
+        android:bottom="8dp"
+        android:drawable="@drawable/ic_x"
+        android:left="8dp"
+        android:right="8dp"
+        android:top="8dp" />
+</layer-list>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Zona de subida de fotos (Upload): fondo surface y borde discontinuo. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/color_border_strong">
+    <item>
+        <shape>
+            <solid android:color="@color/color_bg_surface" />
+            <stroke
+                android:width="@dimen/border_width"
+                android:color="@color/color_border_dashed"
+                android:dashWidth="4dp"
+                android:dashGap="3dp" />
+        </shape>
+    </item>
+</ripple>
