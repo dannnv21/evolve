@@ -1,7 +1,7 @@
 """Worker de la cola trabajos_ia.
 
 Se ejecuta aparte de la API:  flask --app run ai-worker
-Cada trabajo se reserva con SELECT ... FOR UPDATE SKIP LOCKED, así que
+Cada trabajo se reserva con un UPDATE condicionado a estado = 'en_cola', así que
 pueden funcionar varios workers a la vez sin coger el mismo trabajo.
 """
 import logging
@@ -27,17 +27,23 @@ EXTENSIONS = {"image/webp": ".webp", "image/png": ".png", "image/jpeg": ".jpg"}
 
 
 def claim_next_job() -> Optional[dict]:
+    # Sin SKIP LOCKED: MariaDB < 10.6 (la de XAMPP) no lo admite. El UPDATE condicionado a 'en_cola'
+    # es atómico, así que si otro worker se adelanta afecta a 0 filas y se prueba con el siguiente.
     db = get_db()
-    with db.transaction():
-        job = db.fetch_one(
-            """SELECT * FROM trabajos_ia WHERE estado = 'en_cola' AND disponible_desde <= %s
-                ORDER BY prioridad, id LIMIT 1 FOR UPDATE SKIP LOCKED""", (now(),))
-        if job is None:
-            return None
-        db.execute("""UPDATE trabajos_ia SET estado = 'procesando', intentos = intentos + 1, iniciado_en = %s,
-                             bloqueado_por = %s WHERE id = %s""", (now(), WORKER_ID, job["id"]))
-    job["intentos"] += 1
-    return job
+    for _ in range(10):
+        with db.transaction():
+            job = db.fetch_one(
+                """SELECT * FROM trabajos_ia WHERE estado = 'en_cola' AND disponible_desde <= %s
+                    ORDER BY prioridad, id LIMIT 1""", (now(),))
+            if job is None:
+                return None
+            claimed = db.execute_rowcount(
+                """UPDATE trabajos_ia SET estado = 'procesando', intentos = intentos + 1, iniciado_en = %s,
+                          bloqueado_por = %s WHERE id = %s AND estado = 'en_cola'""", (now(), WORKER_ID, job["id"]))
+        if claimed:
+            job["intentos"] += 1
+            return job
+    return None
 
 
 def _load_inputs(version: dict) -> DesignInputs:

@@ -1,6 +1,6 @@
 -- =====================================================================
 --  EVOLVE · Rebuild your Ride · Base de datos relacional · v3
---  Motor: MySQL 8.0.16+ (Community, GPL) o MariaDB 10.5+  · InnoDB · utf8mb4
+--  Motor: MySQL 8.0.16+ (Community, GPL) o MariaDB 10.4+ (XAMPP)  · InnoDB · utf8mb4
 --  Versión usada por la API Flask (contraseñas reales de prueba y archivos en almacenamiento local)
 --
 --  Flujo que cubre:
@@ -618,7 +618,7 @@ CREATE TABLE replicas (
 ) ENGINE=InnoDB;
 
 -- Cola de trabajos de IA en la propia base de datos (sin Redis).
--- El worker coge trabajos con: SELECT ... FOR UPDATE SKIP LOCKED
+-- El worker coge trabajos con un UPDATE condicionado a estado = 'en_cola' (sin SKIP LOCKED, que MariaDB 10.4 no tiene)
 CREATE TABLE trabajos_ia (
     id               BIGINT UNSIGNED  NOT NULL AUTO_INCREMENT,
     tipo             ENUM('diseno_360','fotograma','control_calidad','modelo_3d') NOT NULL,
@@ -1230,11 +1230,10 @@ INSERT INTO ajustes_taller (clave, valor, actualizado_por) VALUES
 -- Generaciones de IA de un cliente hoy (límite diario):
 --   SELECT COUNT(*) FROM versiones_diseno WHERE creado_por = 10 AND creado_en >= CURDATE();
 -- Siguiente trabajo para el worker de IA:
---   START TRANSACTION;
 --   SELECT id FROM trabajos_ia WHERE estado = 'en_cola' AND disponible_desde <= NOW()
---    ORDER BY prioridad, id LIMIT 1 FOR UPDATE SKIP LOCKED;
---   UPDATE trabajos_ia SET estado = 'procesando', iniciado_en = NOW(), bloqueado_por = 'worker-1' WHERE id = ?;
---   COMMIT;
+--    ORDER BY prioridad, id LIMIT 1;
+--   UPDATE trabajos_ia SET estado = 'procesando', iniciado_en = NOW(), bloqueado_por = 'worker-1'
+--    WHERE id = ? AND estado = 'en_cola';   -- 0 filas afectadas = otro worker se adelantó
 -- Prueba del trigger de stock (debe fallar: "Stock insuficiente"):
 --   INSERT INTO movimientos_stock (pieza_id, tipo, cantidad) VALUES (5, 'salida_pedido', -5);
 -- Prueba de doble reserva (debe fallar: "Franja horaria ocupada"):

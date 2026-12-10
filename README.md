@@ -12,12 +12,12 @@ API REST de **EVOLVE · Rebuild your Ride**, hecha con Flask. Da servicio a la a
 
 - Prefijo de todas las rutas: `/api/v1`
 - 133 endpoints, los mismos de la colección de Postman
-- Base de datos: MySQL 8 (o MariaDB 10.5+) con el esquema `sql/evolve_bbdd.sql`
+- Base de datos: MySQL 8 (o MariaDB 10.4+, la de XAMPP) con el esquema `sql/evolve_bbdd.sql`
 
 ## Requisitos
 
 - Python 3.11 o superior
-- MySQL 8.0.16+ o MariaDB 10.5+ (por ejemplo con XAMPP, Laragon o MySQL Workbench)
+- MySQL 8.0.16+ o MariaDB 10.4+ (por ejemplo con XAMPP, Laragon o MySQL Workbench)
 
 ## Puesta en marcha
 
@@ -156,7 +156,6 @@ Las rutas solo reciben la petición, la validan con su schema y llaman a los ser
 ## Limitaciones conocidas
 
 - **Gemini.** El proveedor está implementado y tiene tests con respuestas simuladas, pero no se ha probado contra la API real. Antes de la demo, haz una prueba con tu clave.
-- **MySQL.** El código para MySQL (PyMySQL) no se ha ejecutado aquí; los tests van sobre SQLite. Si al arrancar ves algún error de SQL, revisa la consulta que indique el log.
 - **Modelo 3D.** El proveedor actual es de demostración: genera un GLB y un STL válidos con forma de coche genérico. Para un modelo real basado en las fotos hay que conectar un servicio como TRELLIS o Hunyuan3D en `app/ai/models3d.py`.
 - **Notificaciones push.** Las notificaciones se guardan en la base de datos y se consultan por la API. No se envían por FCM.
 - **Informes.** Solo se generan en CSV. Si se pide PDF, la API responde `FORMAT_NOT_AVAILABLE`.
