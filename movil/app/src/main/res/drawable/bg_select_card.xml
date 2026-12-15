@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta de selección (tipos del paso 3, horas del paso 4). Elegida: borde rojo y fondo rojizo, además
+     del check o del texto en blanco (nunca solo color). Deshabilitada: se atenúa con alpha en el código. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="@color/color_bg_danger" />
+            <stroke android:width="@dimen/border_width" android:color="@color/color_action_primary" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/color_bg_surface" />
+            <stroke android:width="@dimen/border_width" android:color="@color/color_border_strong" />
+        </shape>
+    </item>
+</selector>

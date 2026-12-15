@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Punto rojo de la campana cuando hay notificaciones sin leer (Badge=On). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/color_action_primary" />
+    <size android:width="@dimen/badge_size" android:height="@dimen/badge_size" />
+</shape>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cuadro del icono «+» del botón Iniciar nuevo pedido. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/border_width" android:color="@color/color_border_on_action" />
+</shape>

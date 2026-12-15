@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- QuickCard de Inicio: fondo surface y borde de 1 dp, con el toque en rojo suave. -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/color_border_strong">
+    <item>
+        <shape>
+            <solid android:color="@color/color_bg_surface" />
+            <stroke android:width="@dimen/border_width" android:color="@color/color_border_default" />
+        </shape>
+    </item>
+</ripple>

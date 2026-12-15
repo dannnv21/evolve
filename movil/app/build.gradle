@@ -1,0 +1,68 @@
+plugins {
+    id 'com.android.application'
+}
+
+// URL de la API desde local.properties (evolve.serverUrl). Por defecto, la del emulador.
+def localProperties = new Properties()
+def localFile = rootProject.file('local.properties')
+if (localFile.exists()) {
+    localFile.withInputStream { localProperties.load(it) }
+}
+def serverUrl = localProperties.getProperty('evolve.serverUrl', 'http://10.0.2.2:8000/api/v1/')
+
+android {
+    namespace = 'com.evolve.movil'
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = 'com.evolve.movil'
+        minSdk = 26
+        targetSdk = 34
+        versionCode = 1
+        versionName = '0.1.0'
+        testInstrumentationRunner = 'androidx.test.runner.AndroidJUnitRunner'
+        buildConfigField 'String', 'API_URL', "\"${serverUrl}\""
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled = false
+        }
+    }
+
+    buildFeatures {
+        buildConfig = true
+        viewBinding = true
+    }
+
+    androidResources {
+        generateLocaleConfig = true
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.10.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.1.0'
+
+    implementation 'com.squareup.retrofit2:retrofit:2.11.0'
+    implementation 'com.squareup.retrofit2:converter-gson:2.11.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+    implementation 'com.google.code.gson:gson:2.11.0'
+
+    // Carga de fotos por URL (Apache 2.0). Primera vez en T7: foto del coche en Inicio.
+    implementation 'com.github.bumptech.glide:glide:4.16.0'
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'com.squareup.okhttp3:mockwebserver:4.12.0'
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IconButton de Figma: círculo de 40 dp, fondo surface y borde de 1 dp. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="oval">
+    <solid android:color="@color/color_bg_surface" />
+    <stroke android:width="@dimen/border_width" android:color="@color/color_border_default" />
+</shape>

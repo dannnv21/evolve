@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Register/Mobile (Figma 48:666). RF-01. Sin teléfono (spec 001, sección 11). -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_auth"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/space_24"
+        android:paddingTop="@dimen/auth_padding_top"
+        android:paddingEnd="@dimen/space_24"
+        android:paddingBottom="@dimen/space_24">
+
+        <include layout="@layout/view_brand" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:minHeight="@dimen/space_24" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/lema"
+            android:textAppearance="@style/TextAppearance.Evolve.Label.Eyebrow" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:accessibilityHeading="true"
+            android:text="@string/registro_titulo"
+            android:textAppearance="@style/TextAppearance.Evolve.Display.H1" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_4"
+            android:text="@string/registro_subtitulo"
+            android:textAppearance="@style/TextAppearance.Evolve.Body.Regular" />
+
+        <!-- Nombre y apellidos en dos columnas, como en el Figma -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/auth_form_top"
+            android:baselineAligned="false"
+            android:orientation="horizontal">
+
+            <com.evolve.movil.ui.comun.CampoTexto
+                android:id="@+id/campo_nombre"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:autofillHints="personGivenName"
+                android:imeOptions="actionNext"
+                android:inputType="textPersonName|textCapWords"
+                app:etiqueta="@string/campo_nombre" />
+
+            <com.evolve.movil.ui.comun.CampoTexto
+                android:id="@+id/campo_apellidos"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_12"
+                android:layout_weight="1"
+                android:autofillHints="personFamilyName"
+                android:imeOptions="actionNext"
+                android:inputType="textPersonName|textCapWords"
+                app:etiqueta="@string/campo_apellidos" />
+        </LinearLayout>
+
+        <com.evolve.movil.ui.comun.CampoTexto
+            android:id="@+id/campo_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:autofillHints="emailAddress"
+            android:hint="@string/campo_email_ejemplo"
+            android:imeOptions="actionNext"
+            android:inputType="textEmailAddress"
+            app:etiqueta="@string/campo_email" />
+
+        <com.evolve.movil.ui.comun.CampoTexto
+            android:id="@+id/campo_contrasena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:autofillHints="newPassword"
+            android:imeOptions="actionNext"
+            android:inputType="textPassword"
+            app:etiqueta="@string/campo_contrasena" />
+
+        <com.evolve.movil.ui.comun.CampoTexto
+            android:id="@+id/campo_repetir"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:autofillHints="newPassword"
+            android:imeOptions="actionDone"
+            android:inputType="textPassword"
+            app:etiqueta="@string/campo_repetir_contrasena" />
+
+        <include android:id="@+id/aviso_error" layout="@layout/view_aviso_error" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/boton_crear"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:text="@string/registro_boton"
+            app:icon="@drawable/ic_arrow_right" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="@dimen/space_16"
+            android:layout_marginBottom="@dimen/space_16"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/registro_con_cuenta"
+                android:textAppearance="@style/TextAppearance.Evolve.Body.Regular"
+                android:textColor="@color/color_text_subtle" />
+
+            <TextView
+                android:id="@+id/enlace_login"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="?attr/selectableItemBackground"
+                android:gravity="center"
+                android:minHeight="@dimen/button_min_height"
+                android:paddingStart="@dimen/space_4"
+                android:paddingEnd="@dimen/space_4"
+                android:text="@string/registro_ir_login"
+                android:textAppearance="@style/TextAppearance.Evolve.Body.Strong" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

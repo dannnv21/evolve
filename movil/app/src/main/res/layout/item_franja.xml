@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Hora de entrada (paso 4). Elegida: borde rojo y texto blanco. Ocupada: deshabilitada al 55 %. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="@dimen/button_min_height"
+    android:background="@drawable/bg_select_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center"
+    android:textAppearance="@style/TextAppearance.Evolve.Body.Strong"
+    android:textColor="@color/select_card_text"
+    tools:text="09:30" />

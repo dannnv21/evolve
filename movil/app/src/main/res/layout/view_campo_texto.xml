@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Contenido de CampoTexto: etiqueta, texto y, si hay error, icono + mensaje (RNF-05). -->
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:parentTag="android.widget.LinearLayout"
+    tools:orientation="vertical">
+
+    <TextView
+        android:id="@+id/campo_etiqueta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:importantForAccessibility="no"
+        android:textAppearance="@style/TextAppearance.Evolve.Label.Field" />
+
+    <EditText
+        android:id="@+id/campo_valor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:background="@null"
+        android:minHeight="24dp"
+        android:padding="0dp"
+        android:textAppearance="@style/TextAppearance.Evolve.Body.Input"
+        android:textCursorDrawable="@null" />
+
+    <LinearLayout
+        android:id="@+id/campo_error"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="7dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="13dp"
+            android:layout_height="13dp"
+            android:importantForAccessibility="no"
+            android:src="@drawable/ic_circle_alert" />
+
+        <TextView
+            android:id="@+id/campo_error_texto"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_weight="1"
+            android:accessibilityLiveRegion="polite"
+            android:textAppearance="@style/TextAppearance.Evolve.Body.Regular"
+            android:textColor="@color/color_text_danger" />
+    </LinearLayout>
+</merge>

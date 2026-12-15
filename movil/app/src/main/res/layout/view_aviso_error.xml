@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Aviso de error del formulario entero (por ejemplo, "Email o contraseña incorrectos"):
+     icono + texto, nunca solo color (RNF-05). Oculto hasta que haya error. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/aviso_error"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_12"
+    android:background="@drawable/bg_field_error"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="@dimen/field_padding_x"
+    android:paddingTop="@dimen/field_padding_y"
+    android:paddingEnd="@dimen/field_padding_x"
+    android:paddingBottom="@dimen/field_padding_y"
+    android:visibility="gone">
+
+    <ImageView
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_circle_alert" />
+
+    <TextView
+        android:id="@+id/aviso_error_texto"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_8"
+        android:layout_weight="1"
+        android:accessibilityLiveRegion="assertive"
+        android:textAppearance="@style/TextAppearance.Evolve.Body.Regular"
+        android:textColor="@color/color_text_danger" />
+</LinearLayout>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tema oscuro por defecto (RNF-06). Radios 0 y sin sombras: la profundidad va con bordes de 1 dp. -->
+<resources>
+    <style name="Theme.Evolve" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/color_action_primary</item>
+        <item name="colorOnPrimary">@color/color_text_on_action</item>
+        <item name="colorSecondary">@color/color_action_primary</item>
+        <item name="colorOnSecondary">@color/color_text_on_action</item>
+        <item name="colorError">@color/color_text_danger</item>
+        <item name="android:colorBackground">@color/color_bg_default</item>
+        <item name="colorSurface">@color/color_bg_surface</item>
+        <item name="colorOnSurface">@color/color_text_default</item>
+        <item name="colorOnBackground">@color/color_text_default</item>
+        <item name="colorOutline">@color/color_border_default</item>
+
+        <item name="android:windowBackground">@color/color_bg_default</item>
+        <item name="android:statusBarColor">@color/color_bg_default</item>
+        <item name="android:navigationBarColor">@color/color_bg_nav</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Sin fontFamily en el tema: pisaría la tipografía de cada textAppearance.
+             Cada texto lleva su estilo (TextAppearance.Evolve.*). -->
+        <item name="android:textColorPrimary">@color/color_text_default</item>
+        <item name="android:textColorSecondary">@color/color_text_muted</item>
+
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Evolve.Square</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Evolve.Square</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Evolve.Square</item>
+        <item name="materialButtonStyle">@style/Widget.Evolve.Button</item>
+    </style>
+
+    <style name="ShapeAppearance.Evolve.Square" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">0dp</item>
+    </style>
+
+    <style name="ShapeAppearance.Evolve.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Botón principal (componente Button de Figma): rojo, sin radio, mínimo 48 dp, Inter Bold 11 en
+         mayúsculas y flecha opcional a la derecha. Deshabilitado al 55 % de opacidad (RNF-01). -->
+    <style name="Widget.Evolve.Button" parent="Widget.Material3.Button">
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:paddingStart">@dimen/space_16</item>
+        <item name="android:paddingEnd">@dimen/space_16</item>
+        <item name="android:textAppearance">@style/TextAppearance.Evolve.Label.Button</item>
+        <item name="backgroundTint">@color/button_primary_background</item>
+        <item name="android:textColor">@color/button_primary_text</item>
+        <item name="iconTint">@color/button_primary_text</item>
+        <item name="iconSize">17dp</item>
+        <item name="iconPadding">9dp</item>
+        <item name="iconGravity">textEnd</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Evolve.Square</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Widget.Evolve.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">@dimen/button_min_height</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAppearance">@style/TextAppearance.Evolve.Label.Button</item>
+        <item name="android:textColor">@color/color_text_default</item>
+        <item name="strokeColor">@color/color_border_default</item>
+        <item name="strokeWidth">@dimen/border_width</item>
+        <item name="shapeAppearance">@style/ShapeAppearance.Evolve.Square</item>
+    </style>
+
+    <!-- Button Secondary de Figma («Ver pedido»): fondo surface-raised y borde fuerte. -->
+    <style name="Widget.Evolve.Button.Secondary" parent="Widget.Evolve.Button.Outlined">
+        <item name="backgroundTint">@color/color_bg_surface_raised</item>
+        <item name="strokeColor">@color/color_border_strong</item>
+    </style>
+
+    <!-- BottomNav de Figma: 72 dp, iconos de 20, texto Label/Small en mayúsculas, activa en rojo y sin
+         la «píldora» de Material 3. -->
+    <style name="Widget.Evolve.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@drawable/bg_nav</item>
+        <item name="backgroundTint">@null</item>
+        <item name="elevation">0dp</item>
+        <item name="itemIconSize">@dimen/nav_icon_size</item>
+        <item name="itemIconTint">@color/nav_item</item>
+        <item name="itemTextColor">@color/nav_item</item>
+        <item name="itemTextAppearanceActive">@style/TextAppearance.Evolve.Label.Nav</item>
+        <item name="itemTextAppearanceInactive">@style/TextAppearance.Evolve.Label.Nav</item>
+        <item name="itemActiveIndicatorStyle">@null</item>
+        <item name="itemRippleColor">@color/color_border_default</item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <!-- QuickCard de Inicio: 92 dp de alto, icono arriba y texto abajo. Dos por fila. -->
+    <style name="Widget.Evolve.QuickCard" parent="">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">@dimen/quick_card_height</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:background">@drawable/bg_quick_card</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Widget.Evolve.QuickCard.Icon" parent="">
+        <item name="android:layout_width">@dimen/quick_icon_size</item>
+        <item name="android:layout_height">@dimen/quick_icon_size</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_gravity">top|start</item>
+        <item name="android:scaleType">fitStart</item>
+        <item name="tint">@color/color_action_primary</item>
+    </style>
+
+    <style name="Widget.Evolve.QuickCard.Title" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textAppearance">@style/TextAppearance.Evolve.Display.Quick</item>
+    </style>
+
+    <style name="Widget.Evolve.QuickCard.Subtitle" parent="">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">2dp</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:textAppearance">@style/TextAppearance.Evolve.Label.Small</item>
+    </style>
+
+    <!-- Cabecera de 64 dp: logo o botón volver a la izquierda, título en el centro y hueco de 40 a la derecha. -->
+    <style name="Widget.Evolve.IconButton" parent="">
+        <item name="android:layout_width">@dimen/icon_button_size</item>
+        <item name="android:layout_height">@dimen/icon_button_size</item>
+        <item name="android:background">@drawable/bg_icon_button</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="tint">@color/color_text_default</item>
+    </style>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tokens de espaciado y tamaños de Figma (colección Spacing). -->
+<resources>
+    <dimen name="space_page_x">18dp</dimen>
+    <dimen name="space_page_top">28dp</dimen>
+    <dimen name="space_4">4dp</dimen>
+    <dimen name="space_8">8dp</dimen>
+    <dimen name="space_12">12dp</dimen>
+    <dimen name="space_16">16dp</dimen>
+    <dimen name="space_20">20dp</dimen>
+    <dimen name="space_24">24dp</dimen>
+
+    <dimen name="header_height">64dp</dimen>
+    <dimen name="bottom_nav_height">72dp</dimen>
+    <dimen name="button_min_height">48dp</dimen>
+    <dimen name="icon_button_size">40dp</dimen>
+    <dimen name="brand_mark_size">28dp</dimen>
+    <dimen name="border_width">1dp</dimen>
+    <dimen name="progress_height">4dp</dimen>
+    <!-- Field de Figma: padding 13 × 11 -->
+    <dimen name="field_padding_x">13dp</dimen>
+    <dimen name="field_padding_y">11dp</dimen>
+    <!-- Login y registro: márgenes de 24 y el logo a 88 del borde superior (contando la barra de estado) -->
+    <dimen name="auth_padding_top">64dp</dimen>
+    <dimen name="auth_form_top">32dp</dimen>
+    <dimen name="auth_bottom_gap">40dp</dimen>
+    <!-- Inicio y notificaciones (T7) -->
+    <dimen name="nav_icon_size">20dp</dimen>
+    <dimen name="badge_size">8dp</dimen>
+    <dimen name="card_last_order_height">380dp</dimen>
+    <dimen name="quick_card_height">92dp</dimen>
+    <dimen name="quick_icon_size">24dp</dimen>
+    <dimen name="card_padding">17dp</dimen>
+    <dimen name="tag_padding_x">8dp</dimen>
+    <dimen name="tag_padding_y">6dp</dimen>
+    <!-- Espacio libre bajo el contenido para que la barra inferior no lo tape -->
+    <dimen name="page_bottom_gap">24dp</dimen>
+    <!-- Nuevo pedido (T8) -->
+    <dimen name="step_size">28dp</dimen>
+    <dimen name="step_check_size">13dp</dimen>
+    <dimen name="select_card_height">60dp</dimen>
+    <dimen name="reference_size">64dp</dimen>
+    <dimen name="success_icon_size">72dp</dimen>
+    <dimen name="upload_height">155dp</dimen>
+</resources>

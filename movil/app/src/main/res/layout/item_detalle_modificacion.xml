@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Detalle de un tipo elegido (paso 3): texto opcional y una foto de referencia propia. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_12"
+    android:orientation="vertical">
+
+    <com.evolve.movil.ui.comun.CampoTexto
+        android:id="@+id/campo_detalle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/paso3_detalle_ejemplo"
+        android:imeOptions="actionNext"
+        android:inputType="textCapSentences" />
+
+    <!-- Sin foto: botón para añadirla -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/boton_referencia"
+        style="@style/Widget.Evolve.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_8"
+        android:text="@string/paso3_referencia_anadir"
+        app:icon="@drawable/ic_image_plus"
+        app:iconGravity="textStart" />
+
+    <!-- Con foto: miniatura, estado y X -->
+    <LinearLayout
+        android:id="@+id/bloque_referencia"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_8"
+        android:background="@drawable/bg_card"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="@dimen/space_8"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <FrameLayout
+            android:layout_width="@dimen/reference_size"
+            android:layout_height="@dimen/reference_size">
+
+            <ImageView
+                android:id="@+id/miniatura"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop" />
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/subiendo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="@color/color_action_primary"
+                app:indicatorSize="24dp"
+                app:trackColor="@color/color_bg_track" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/space_12"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/paso3_referencia"
+                android:textAppearance="@style/TextAppearance.Evolve.Body.Strong"
+                android:textColor="@color/color_text_default" />
+
+            <!-- Motivo si no se subió: icono + texto -->
+            <TextView
+                android:id="@+id/texto_error"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/space_4"
+                android:drawablePadding="6dp"
+                android:gravity="center_vertical"
+                android:textAppearance="@style/TextAppearance.Evolve.Label.Small"
+                android:textColor="@color/color_text_danger"
+                android:visibility="gone"
+                app:drawableStartCompat="@drawable/ic_circle_alert_small"
+                app:drawableTint="@color/color_text_danger"
+                tools:text="Supera los 10 MB"
+                tools:visibility="visible" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/boton_quitar"
+            android:layout_width="@dimen/button_min_height"
+            android:layout_height="@dimen/button_min_height"
+            android:background="@null"
+            android:padding="8dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/bg_photo_remove_icon"
+            tools:ignore="ContentDescription" />
+    </LinearLayout>
+</LinearLayout>

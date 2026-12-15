@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paso 3 (RF-08): tipos de modificación (varios), detalle por tipo, descripción libre y banner de IA. -->
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="@dimen/space_page_x"
+        android:paddingTop="31dp"
+        android:paddingEnd="@dimen/space_page_x"
+        android:paddingBottom="@dimen/space_24">
+
+        <TextView
+            android:id="@+id/eyebrow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.Evolve.Label.Eyebrow"
+            tools:text="Paso 3 de 4" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:accessibilityHeading="true"
+            android:text="@string/paso3_titulo"
+            android:textAppearance="@style/TextAppearance.Evolve.Display.H1"
+            tools:ignore="UnusedAttribute" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="7dp"
+            android:text="@string/paso3_subtitulo"
+            android:textAppearance="@style/TextAppearance.Evolve.Body.Regular" />
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/cargando"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="@color/color_action_primary"
+            app:trackColor="@color/color_bg_track"
+            app:trackCornerRadius="0dp"
+            app:trackThickness="@dimen/progress_height" />
+
+        <GridLayout
+            android:id="@+id/tipos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="-4dp"
+            android:layout_marginTop="18dp"
+            android:layout_marginEnd="-4dp"
+            android:columnCount="2" />
+
+        <LinearLayout
+            android:id="@+id/lista_detalles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <com.evolve.movil.ui.comun.CampoTexto
+            android:id="@+id/campo_descripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_16"
+            android:hint="@string/paso3_descripcion_ejemplo"
+            android:imeOptions="actionDone"
+            android:inputType="textMultiLine|textCapSentences"
+            app:etiqueta="@string/paso3_descripcion" />
+
+        <!-- Banner «Previsualizar con IA» (RF-21, llega en la T10) -->
+        <LinearLayout
+            android:id="@+id/banner_ia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_12"
+            android:background="@drawable/bg_ai_banner"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center_vertical"
+            android:minHeight="@dimen/select_card_height"
+            android:orientation="horizontal"
+            android:padding="@dimen/space_16">
+
+            <ImageView
+                android:layout_width="@dimen/quick_icon_size"
+                android:layout_height="@dimen/quick_icon_size"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_wand_sparkles"
+                app:tint="@color/color_action_primary" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/space_12"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/paso3_ia_titulo"
+                    android:textAppearance="@style/TextAppearance.Evolve.Body.Strong"
+                    android:textColor="@color/color_text_default" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="@string/paso3_ia_sub"
+                    android:textAppearance="@style/TextAppearance.Evolve.Label.Small" />
+            </LinearLayout>
+
+            <ImageView
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:importantForAccessibility="no"
+                android:src="@drawable/ic_chevron_right"
+                app:tint="@color/color_text_default" />
+        </LinearLayout>
+
+        <include
+            android:id="@+id/aviso_error"
+            layout="@layout/view_aviso_error" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/boton_continuar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/continuar"
+            app:icon="@drawable/ic_arrow_right" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

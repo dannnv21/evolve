@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tarjeta de vehículo del paso 1: la elegida lleva borde rojo (además del icono de check). -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="@color/color_bg_surface" />
+            <stroke android:width="@dimen/border_width" android:color="@color/color_action_primary" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/color_bg_surface" />
+            <stroke android:width="@dimen/border_width" android:color="@color/color_border_strong" />
+        </shape>
+    </item>
+</selector>

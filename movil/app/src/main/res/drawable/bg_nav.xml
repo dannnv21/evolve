@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- BottomNav: fondo nav con una línea de 1 dp arriba. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape><solid android:color="@color/color_border_default" /></shape>
+    </item>
+    <item android:top="@dimen/border_width">
+        <shape><solid android:color="@color/color_bg_nav" /></shape>
+    </item>
+</layer-list>

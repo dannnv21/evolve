@@ -1,8 +1,34 @@
+# Secretos: cada uno tiene su .env a partir de .env.example
 .env
+*.env
+!.env.example
+.claude/settings.local.json
+
+# Python (evolve-api)
+.venv/
+venv/
 __pycache__/
 *.pyc
 .pytest_cache/
-.venv/
-venv/
-storage/*
-!storage/.gitkeep
+evolve-api/storage/*
+!evolve-api/storage/.gitkeep
+
+# Android (movil)
+movil/local.properties
+movil/.gradle/
+movil/.idea/
+movil/build/
+movil/app/build/
+movil/captures/
+*.apk
+*.aab
+
+# .NET (escritorio)
+escritorio/**/bin/
+escritorio/**/obj/
+escritorio/.vs/
+*.user
+
+# Sistema
+Thumbs.db
+.DS_Store

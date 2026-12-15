@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mobile/Card/Notification: sin leer lleva la etiqueta «Nuevo» y el fondo destacado. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="@dimen/space_12"
+    android:background="@drawable/bg_notification_unread"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:orientation="vertical"
+    android:padding="@dimen/card_padding">
+
+    <TextView
+        android:id="@+id/etiqueta_nuevo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="@dimen/space_8"
+        android:background="@color/color_status_working"
+        android:paddingStart="@dimen/tag_padding_x"
+        android:paddingTop="@dimen/tag_padding_y"
+        android:paddingEnd="@dimen/tag_padding_x"
+        android:paddingBottom="@dimen/tag_padding_y"
+        android:text="@string/notificaciones_nuevo"
+        android:textAppearance="@style/TextAppearance.Evolve.Label.Field"
+        android:textColor="@color/color_text_on_action" />
+
+    <TextView
+        android:id="@+id/titulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textAppearance="@style/TextAppearance.Evolve.Display.H2Card"
+        tools:text="Tu vehículo está en proceso" />
+
+    <TextView
+        android:id="@+id/cuerpo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_8"
+        android:textAppearance="@style/TextAppearance.Evolve.Body.Regular"
+        tools:text="El equipo ha comenzado a aplicar el wrap." />
+
+    <TextView
+        android:id="@+id/cuando"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_4"
+        android:textAppearance="@style/TextAppearance.Evolve.Label.Small"
+        tools:text="Hace 18 minutos" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/boton_ver_pedido"
+        style="@style/Widget.Evolve.Button.Secondary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/space_16"
+        android:text="@string/notificaciones_ver_pedido" />
+</LinearLayout>

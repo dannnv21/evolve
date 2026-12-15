@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Nuevo pedido (Figma NewOrder-Step*/Mobile): cabecera, stepper de 4 pasos y el paso actual. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_auth"
+    android:orientation="vertical"
+    tools:context=".ui.pedido.NuevoPedidoActivity">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/header_height"
+        android:paddingStart="@dimen/space_20"
+        android:paddingEnd="@dimen/space_20">
+
+        <ImageButton
+            android:id="@+id/boton_volver"
+            style="@style/Widget.Evolve.IconButton"
+            android:layout_gravity="center_vertical|start"
+            android:contentDescription="@string/volver"
+            android:src="@drawable/ic_arrow_left" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/nuevo_titulo"
+            android:textAppearance="@style/TextAppearance.Evolve.Display.HeaderTitle" />
+
+        <FrameLayout
+            android:layout_width="@dimen/icon_button_size"
+            android:layout_height="@dimen/icon_button_size"
+            android:layout_gravity="center_vertical|end">
+
+            <ImageButton
+                android:id="@+id/boton_campana"
+                style="@style/Widget.Evolve.IconButton"
+                android:contentDescription="@string/notificaciones_abrir"
+                android:src="@drawable/ic_bell" />
+
+            <View
+                android:id="@+id/punto_no_leidas"
+                android:layout_width="@dimen/badge_size"
+                android:layout_height="@dimen/badge_size"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="6dp"
+                android:layout_marginEnd="6dp"
+                android:background="@drawable/bg_badge"
+                android:importantForAccessibility="no"
+                android:visibility="gone" />
+        </FrameLayout>
+    </FrameLayout>
+
+    <com.evolve.movil.ui.pedido.StepperView
+        android:id="@+id/stepper"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/space_page_x"
+        android:layout_marginTop="@dimen/space_page_top"
+        android:layout_marginEnd="@dimen/space_page_x" />
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/contenedor_paso"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</LinearLayout>
